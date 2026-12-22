@@ -1,16 +1,111 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**deborahineza252/deborahineza252** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · deborahineza252</sub></p>
+<h1>DEBORAH INEZA</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>aspiring software developer and data analyst with a focus on building functional and aesthetically pleasing web applications.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in CAPE TOWN</sub></p>
+<p><a href="https://github.com/deborahineza252">GitHub</a> &nbsp;·&nbsp; <a href="https://deborahineza252.github.io/portfolio/">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/290296062?u=e28f7f0462b5da8eb379be8f5c3f0be70117adde&amp;v=4" width="180" alt="DEBORAH INEZA GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-Here are some ideas to get you started:
+<h2>What teams can evaluate quickly</h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · HTML · CSS · JavaScript</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>2 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>25 contributions · 11 active days</p></td>
+</tr>
+</table>
+
+<p><sub>aspiring software developer and data analyst with a focus on building functional and aesthetically pleasing web applications.</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>2</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>25</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=deborahineza252"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=deborahineza252&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F290296062%3Fu%3De28f7f0462b5da8eb379be8f5c3f0be70117adde%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=deborahineza252&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F290296062%3Fu%3De28f7f0462b5da8eb379be8f5c3f0be70117adde%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="DEBORAH INEZA GitHub proof metrics" />
+</picture></a>
+</p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=deborahineza252&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F290296062%3Fu%3De28f7f0462b5da8eb379be8f5c3f0be70117adde%26v%3D4&repos=deborahineza252%2Fportfolio&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=deborahineza252&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F290296062%3Fu%3De28f7f0462b5da8eb379be8f5c3f0be70117adde%26v%3D4&repos=deborahineza252%2Fportfolio&v=recruiter-projects-1&mode=dark" width="100%" alt="DEBORAH INEZA selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/deborahineza252/portfolio">portfolio</a></h3>
+<p>my personal portfolio of my work</p>
+<p><sub>HTML · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/deborahineza252/portfolio">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=deborahineza252&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F290296062%3Fu%3De28f7f0462b5da8eb379be8f5c3f0be70117adde%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=deborahineza252&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F290296062%3Fu%3De28f7f0462b5da8eb379be8f5c3f0be70117adde%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="DEBORAH INEZA technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="33%" align="center"><strong>HTML</strong><br /><sub>54% of public code</sub></td>
+<td width="33%" align="center"><strong>CSS</strong><br /><sub>35% of public code</sub></td>
+<td width="33%" align="center"><strong>JavaScript</strong><br /><sub>10% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=deborahineza252&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F290296062%3Fu%3De28f7f0462b5da8eb379be8f5c3f0be70117adde%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=deborahineza252&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F290296062%3Fu%3De28f7f0462b5da8eb379be8f5c3f0be70117adde%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="DEBORAH INEZA contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/deborahineza252">GitHub</a><br /><a href="https://deborahineza252.github.io/portfolio/">Website</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>DEBORAH INEZA · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=deborahineza252">GitSkins</a></sub></p>
